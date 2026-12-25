@@ -8,7 +8,7 @@
 // - the map's size in src/play/play.html.
 import {existsSync, readFileSync, writeFileSync} from "node:fs"
 import type {Point} from "@rzymek/rally-the-troops-module/map"
-import {readTerrain, type Terrain} from "@rzymek/rally-the-troops-module/tools"
+import {readTerrain, type Terrain} from "../terrain-editor/server.ts"
 import {LAYERS} from "./layers.ts"
 
 export interface MapSpace {

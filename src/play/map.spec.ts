@@ -1,7 +1,7 @@
 import {readFileSync} from "node:fs"
 import {expect, it} from "vitest"
 import {readMapSvg} from "@rzymek/rally-the-troops-module/map"
-import {readTerrain} from "@rzymek/rally-the-troops-module/tools"
+import {readTerrain} from "../../tools/terrain-editor/server.ts"
 import {SPACES} from "../rules/game/map-data"
 import {areaMap} from "../../tools/map/area/gen-map"
 import {hexMap} from "../../tools/map/hex/gen-map"
